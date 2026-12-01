@@ -1,10 +1,13 @@
 import os
-from google import genai
+from openai import OpenAI
 from dotenv import load_dotenv
 
 load_dotenv()
 
-client = genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
+client = OpenAI(
+    base_url="https://openrouter.ai/api/v1",
+    api_key=os.getenv("OPEN_API_KEY"),
+)
 
 
 def predict_output(code: str, language: str):
@@ -20,6 +23,9 @@ def predict_output(code: str, language: str):
     {code}
     """
 
-    response = client.models.generate_content(model="gemini-2.5-flash", contents=prompt)
+    response = client.chat.completions.create(
+        model="liquid/lfm-3-1.7b:free",
+        messages=[{"role": "user", "content": prompt}],
+    )
 
-    return response.text
+    return response.choices[0].message.content
