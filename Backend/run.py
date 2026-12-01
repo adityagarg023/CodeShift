@@ -20,6 +20,6 @@ def predict_output(code: str, language: str):
     {code}
     """
 
-    response = client.models.generate_content(model="gemini-3.8-flash", contents=prompt)
+    response = client.models.generate_content(model="gemini-2.5-flash", contents=prompt)
 
     return response.text
