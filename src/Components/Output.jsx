@@ -22,7 +22,7 @@ const Output = ({ code, language }) => {
   };
 
   return (
-    <div className="ml-10 mr-2 mt-10">
+    <div className="ml-10 mt-10">
       <button
         onClick={handleRun}
         disabled={loading}
@@ -31,7 +31,7 @@ const Output = ({ code, language }) => {
         {loading ? "Running..." : "Run"}
       </button>
 
-      <pre className="bg-[#1E1E1E] w-[20vw] h-[74vh] overflow-auto whitespace-pre-wrap p-3 text-white mt-3">
+      <pre className="bg-[#1E1E1E] mr-2 w-[20vw] h-[74vh] overflow-auto whitespace-pre-wrap p-3 text-white mt-3">
         <p>codeshift: </p> {output}
       </pre>
 
