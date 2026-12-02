@@ -15,7 +15,7 @@ const App = () => {
     <div>
       <Header />
 
-      <main className="flex align-center">
+      <main className="flex gap-4 align-center">
         <UserCode
           code={sourceCode}
           setCode={setSourceCode}

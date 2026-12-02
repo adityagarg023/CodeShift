@@ -35,7 +35,7 @@ const Convert = ({
       <button
         onClick={handleConvert}
         disabled={loading}
-        className="text-white h-15 w-50 bg-[#191919] m-10 absolute top-[10vh] left-[27vw] font-bold border border-solid border-white text-center text-[2.5vh]"
+        className="text-white flex px-4 py-1 bg-[#191919] m-10 absolute top-[10vh] left-[27vw] font-bold border border-solid border-white text-center text-[2vh]"
       >
         {loading ? "Converting..." : "Convert"}
       </button>

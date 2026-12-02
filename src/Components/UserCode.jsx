@@ -18,9 +18,9 @@ const UserCode = ({ language, setLanguage, code, setCode }) => {
       <LangSelector language={language} onLanguageChange={setLanguage} />
 
       <MonacoEditor
-        className="ml-10 mt-5 mr-10"
-        width="33vw"
-        height="70vh"
+        className="ml-10 mt-5"
+        width="38vw"
+        height="75vh"
         language={monacoLanguages[language]}
         theme="vs-dark"
         value={code}

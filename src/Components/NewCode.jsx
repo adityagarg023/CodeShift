@@ -21,8 +21,8 @@ const NewCode = ({ code, setCode, language, setLanguage }) => {
 
       <MonacoEditor
         className="ml-20 mt-5"
-        width="33vw"
-        height="70vh"
+        width="38vw"
+        height="75vh"
         language={monacoLanguages[language]}
         theme="vs-dark"
         value={code}
