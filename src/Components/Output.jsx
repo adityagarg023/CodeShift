@@ -22,7 +22,7 @@ const Output = ({ code, language }) => {
   };
 
   return (
-    <div className="ml-10 mt-10">
+    <div className="ml-10 mr-2 mt-10">
       <button
         onClick={handleRun}
         disabled={loading}
